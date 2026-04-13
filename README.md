@@ -1,85 +1,78 @@
-# OpenClaw Local AI Stack
+OpenClaw AI Platform
 
-A production-ready self-hosted AI infrastructure built around **Ollama + OpenClaw + Monitoring + Reverse Proxy + Telegram Bot Integration.**
+A production-grade, self-hosted AI platform for deploying, managing, and monitoring local LLM workloads using modern DevOps practices.
 
-This project provides a complete local AI environment including:  
-- Local LLM inference powered by Ollama (GPU accelerated)
-- OpenClaw Gateway & CLI integration
-- Telegram Bot integration for remote AI access
-- Full monitoring stack (Prometheus + Grafana)
-- Reverse proxy routing (Traefik)
-- Fully containerized Docker architecture
-- Designed for secure, self-hosted deployments
+Built around a modular architecture, this platform combines local AI inference, observability, automation, and secure remote access into a single, scalable solution.
 
-The stack is optimized for local GPU environments and suitable for:  
-- AI automation projects
-- DevOps AI experimentation
-- Portfolio / freelance demonstrations
-- Production-ready local LLM setups
-- Chat-based AI assistants via Telegram
+🧠 Overview
 
+OpenClaw AI Platform enables you to run powerful AI models locally while maintaining full control over your infrastructure.
 
-## Telegram Integration
+It integrates LLM inference, monitoring, reverse proxying, and chatbot interaction into a unified system designed for real-world usage — not just experimentation.
 
-The stack includes Telegram Bot integration that allows:  
-- Sending prompts directly from Telegram
-- Receiving AI responses powered by local Ollama models
-- Remote interaction with your self-hosted LLM
-- Secure token-based access control
+⚙️ Core Features
+🧠 Local LLM Inference
+Run models locally using Ollama with GPU acceleration
+🔗 OpenClaw Integration
+Gateway & CLI for structured AI workflows and automation
+🤖 Telegram Bot Interface
+Interact with your AI remotely via secure chat commands
+📊 Full Observability Stack
+Monitor metrics with Prometheus and visualize in Grafana
+🌐 Reverse Proxy (Traefik)
+Dynamic routing, service discovery, and clean exposure
+🐳 Containerized Architecture
+Fully managed with Docker Compose for portability
+🔐 Self-Hosted & Secure
+No external AI APIs required — full data ownership
+🏗 Architecture Highlights
+Microservices-based design
+Internal Docker networking
+Service discovery via Traefik
+Metrics pipeline (Exporters → Prometheus → Grafana)
+AI request flow: Telegram → Bot → Gateway → Ollama
+📡 Service Endpoints
+Service	Port
+Ollama	11435
+Prometheus	9090
+Grafana	3000
+Traefik	80
+Traefik Dashboard	8080
+🤖 Telegram Integration
 
-This enables real-world chatbot automation scenarios without relying on external AI APIs.
----
+The platform includes a fully functional Telegram bot that allows:
 
-## Project Documentation
+Sending prompts directly from your phone
+Receiving responses from your local LLM
+Running AI tasks remotely
+Secure access using bot token authentication
 
-If you'd like to explore the system design and deployment steps in detail:
+This enables real-world AI automation without relying on cloud providers.
 
-| Document | Description |
-|----------|------------|
-| 🏗 Architecture | System design, services, and network topology. [Read more](./docs/architecture.md) |
-| 🚀 Deployment | Installation steps and startup commands. [Read more](./docs/deployment.md) |
+🛠 Technology Stack
+Docker & Docker Compose
+NVIDIA Container Toolkit
+Ollama (LLM Runtime)
+OpenClaw (AI Gateway)
+Prometheus (Monitoring)
+Grafana (Visualization)
+Traefik (Reverse Proxy)
+Telegram Bot API
+💡 Use Cases
+Local AI assistants
+DevOps + AI experimentation
+Self-hosted chatbot systems
+Offline AI environments
+Portfolio & freelance demonstrations
+Production-ready LLM deployments
+📚 Documentation
+Section	Description
+🏗 Architecture	System design and service interactions
+🚀 Deployment	Setup instructions and run commands
+🎯 Key Value
 
----
+Run AI locally. Monitor everything. Control your stack.
 
-## 📡 Service Ports
-
-| Service | Port |
-|----------|------|
-| Ollama | 11435 |
-| Prometheus | 9090 |
-| Grafana | 3000 |
-| Traefik | 80 |
-| Traefik Dashboard | 8080 |
-
----
-
-## 🛠 Tech Stack
-
-- Docker 29+
-- NVIDIA Docker Runtime
-- Ollama
-- OpenClaw
-- Prometheus
-- Grafana
-- Traefik
-- Telegram Bot API
-
----
-
-## 💡 Use Case
-
-This stack demonstrates how to:
-
-- Deploy a GPU-backed local LLM
-- Expose AI services behind a reverse proxy
-- Integrate a messaging bot (Telegram) with a local AI model
-- Collect inference metrics
-- Visualize performance in Grafana
-- Structure a modular AI infrastructure using Docker Compose
-
----
-
-## 👤 Author
-
-Hossam El Bassuiony  
-DevOps Engineer | Infrastructure & Automation
+👤 Author
+Abdellatif mohamed
+DevOps Engineer
